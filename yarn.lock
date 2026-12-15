@@ -1260,13 +1260,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"czg@npm:1.14.0":
-  version: 1.14.0
-  resolution: "czg@npm:1.14.0"
+"czg@npm:1.14.1":
+  version: 1.14.1
+  resolution: "czg@npm:1.14.1"
   bin:
     czg: bin/index.js
     git-czg: bin/index.js
-  checksum: 10c0/1630af2ae36850e22cfc5e2fcdc738a31f0aecc909a40190d7e37cbd32f3f08f3c58e20cd891a9ded91f450e17ed43a8f9873a22cc3eca8a89d81aeca5529fef
+  checksum: 10c0/df65567c7ae064a1c6c78c322512438cc0ada2e2eee68cc8a52e3dfa2092241dc02edc6c4b2eedc7f7c05994b5622687d5c8d19ed212beb38dc15e3697b47f2f
   languageName: node
   linkType: hard
 
@@ -1611,7 +1611,7 @@ __metadata:
     "@vercel/speed-insights": "npm:2.1.1"
     "@vitest/coverage-v8": "npm:5.1.2"
     bootstrap: "npm:5.3.9"
-    czg: "npm:1.14.0"
+    czg: "npm:1.14.1"
     fast-memoize: "npm:2.5.2"
     gray-matter: "npm:4.0.3"
     husky: "npm:9.1.7"
