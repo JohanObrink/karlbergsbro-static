@@ -1616,7 +1616,7 @@ __metadata:
     gray-matter: "npm:4.0.3"
     husky: "npm:9.1.7"
     next: "npm:16.5.3"
-    nodemailer: "npm:10.6.8"
+    nodemailer: "npm:11.3.0"
     react: "npm:19.3.1"
     react-bootstrap: "npm:2.10.10"
     react-dom: "npm:19.3.1"
@@ -2458,10 +2458,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:10.6.8":
-  version: 10.6.8
-  resolution: "nodemailer@npm:10.6.8"
-  checksum: 10c0/ba3f80aaf768d0cc7d7d2288063d72240e5d624f67d3a044bbd9feec34c3a77fa35d17ec206b6ef16376b34ec2d696ac498a6bd239585f3c3e3fb187314e1d00
+"nodemailer@npm:11.3.0":
+  version: 11.3.0
+  resolution: "nodemailer@npm:11.3.0"
+  checksum: 10c0/f4b55a8a6dc25e5551e9d2f51ab0b40938166760726564b4d9eb5f9b44a025613085f21850a6532c666f2f9ce546c4e2bef93181683eee1a54319a8cf9c36e55
   languageName: node
   linkType: hard
 
